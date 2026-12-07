@@ -1,14 +1,18 @@
-Hi, I'm Luke 👋
 
-💻 Software Developer with a passion for development, infrastructure and system administration.
+# Hi, I'm Luke 👋
 
-🏢 Developer @ MantelVPN
-🌐 Working on Vela – a minimal browser built with Electron & React
-🖥️ Interested in Linux, server infrastructure, virtualization and system integration
-Languages & Development
+💻 Software Developer interested in development, infrastructure and system administration.
 
-!Go !TypeScript !React !Next.js !Rust !Kotlin
+- 🏢 Developer @ [MantelVPN](https://mantelvpn.com)
+- 🌐 Working on [Vela](https://github.com/Aepzie/vela) – a minimal browser built with Electron & React
+- 🖥️ Interested in Linux, server infrastructure, virtualization and system integration
 
-Infrastructure & Tools
+### Languages & Development
 
-!Linux !Proxmox !Docker !Nginx !Cloudflare !Git
+[![My Skills](https://skillicons.dev/icons?i=go,ts,react,nextjs,rust,kotlin&theme=dark)](https://skillicons.dev)
+
+### Infrastructure & Tools
+
+[![My Skills](https://skillicons.dev/icons?i=linux,debian,docker,nginx,cloudflare,git,bash,ansible,grafana&theme=dark)](https://skillicons.dev)
+
+**Also working with:** Proxmox VE · Docker Compose · Server Administration · Networking · Virtualization
